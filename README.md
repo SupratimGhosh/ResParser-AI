@@ -47,10 +47,10 @@ Ollama is required for certain AI features. Follow these steps to install:
 ```bash
 ollama --version
 ```
-4.  Pull the required model (e.g., llama2):
+4.  Pull the required model (e.g., mistral):
 
 ```bash
-ollama pull llama2
+ollama pull mistral:latest
 ```
 
 ## Steps to Use the Project
